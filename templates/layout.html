@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Plot Housing and Income Data</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  </head>
+
+  <header>
+      <h1>HOUSING</h1>
+  </header>
+
+  <body>
+    {% block body %}{% endblock %}
+
+    <footer>
+      <strong>Note:</strong> 'Income Needed' is an estimate of the annual household income needed to spend less than
+      30% of monthly income on the total monthly payment after purchasing the typical home with
+      a 20% down payment.
+      <br>
+      <a href="https://www.zillow.com/research/data/">https://www.zillow.com/research/data/</a>
+    </footer>
+  </body>
+
+</html>

@@ -1,0 +1,4 @@
+## required packages:
+flask
+pandas
+plotly

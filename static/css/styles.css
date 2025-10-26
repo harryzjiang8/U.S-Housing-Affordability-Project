@@ -1,0 +1,19 @@
+header {
+    text-align: center;
+    color: darkblue;
+}
+
+body {
+    background-color: lavender;
+    align-content: center;
+    justify-content: center;
+}
+
+main {
+    text-align: center;
+    padding-top: 10px;
+}
+
+footer {
+    padding-top: 20px;
+}

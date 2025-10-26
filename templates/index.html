@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+    <main>
+        <img src="../static/images/cool_mansion.jpg" width="400" height="250">
+        <img src="../static/images/rundownShack.jpg">
+        <p>Choose a location to plot!</p>
+        <form method="POST" action="/plot">
+            <label for="State">Locations:</label>
+            <select name="state" id="states">
+                {% for state in states %}
+                    <option value="{{ state }}">{{ state }}</option>
+                {% endfor %}
+            </select>
+            <input type="submit" value="Submit">
+        </form>
+    </main>
+
+
+{% endblock %}

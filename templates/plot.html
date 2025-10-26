@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <body>
+    <h2>Here are your plots!</h2>
+    <br>
+    {% if state != 'United States' %}
+    <h2>Median Income Needed to Buy a House in {{ state }} Compared to Median Income</h2>
+    {% else %}
+    <h2>Median Income Needed to Buy a House in the {{ state }} Compared to Median Income</h2>
+    {% endif %}
+    {{ plot1 | safe }}
+    </body>
+
+<body>
+{% if state != 'United States' %}
+<h2>Median Income Needed for Cities in {{ state }} Compared to Median Income:</h2>
+{{ plot2 | safe }}
+{% endif %}
+
+    <br>
+    <form action="/">
+        <input type="submit" value="Go Back">
+    </form>
+</body>
+{% endblock %}

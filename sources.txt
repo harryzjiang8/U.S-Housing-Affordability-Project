@@ -1,0 +1,12 @@
+## Sources and Acknowledgement
+
+- I used Zillow to get the dataset for the median average income needed for each state:
+https://www.zillow.com/research/data/
+- I got median income per state from the U.S. Census Bureau: U.S. Census Bureau, U.S. Department of Commerce.
+"Income in the Past 12 Months (in 2023 Inflation-Adjusted Dollars)." American Community Survey,
+ACS 1-Year Estimates Subject Tables, Table S1901, 2023,
+https://data.census.gov/table/ACSST1Y2023.S1901?q=median+income+by+state. Accessed on May 31, 2025.
+- I used ChatGPT-plus to generate a dictionary of states and their abbreviations (May 25, 2025) -
+"python dictionary with key as state name and value 2 letter abbreviation"
+- I used FRED to get the data set for the median household income in the United States:
+https://fred.stlouisfed.org/data/MEHOINUSA672N
